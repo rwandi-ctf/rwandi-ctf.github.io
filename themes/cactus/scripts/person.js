@@ -5,7 +5,7 @@ const people = {
         image: "https://cdn.discordapp.com/avatars/234312273605296129/51ebdaadb65f279337ce85dd19df6c54.png",
     },
     foo: {
-        image: "https://cdn.discordapp.com/avatars/345425473213562900/df6e21c85383702b7ca78035bcc1d648.png",
+        image: "https://cdn.discordapp.com/avatars/345425473213562900/1ec645eb0a860dc440750c3ac0e960d8.png",
     },
     hartmannsyg: {
         image: "https://cdn.discordapp.com/avatars/1154815737341419530/642de2cc83c049d7aa44a1ebb4b43331.png",
