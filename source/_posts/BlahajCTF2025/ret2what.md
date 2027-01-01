@@ -299,3 +299,4 @@ p.sendline(payload)
 
 p.interactive()
 ```
+Actually, the first version of this challenge that I made revolved around chaining 4 ret2dlresolves but I thought that was hellish so I decided to reduce the number of times you needed to do it and instead focused on incorporating process_vm_read/write calls which are pretty niche ig in linux as a bonus technique
