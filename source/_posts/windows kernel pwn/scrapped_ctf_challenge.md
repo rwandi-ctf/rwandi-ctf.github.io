@@ -7,6 +7,8 @@ tags:
 categories: Windows Kernel Pwn
 ---
 
+by {% person fs %}
+
 I was meant to write a challenge for BlahajCTF 2026 which I did, however I scrapped it since it might've been too much for a finals challenge. Still, I wanna make a writeup about this since i feel like it's a nice intro to the windows kernel. Anyway, some context: This challenge is meant to be tried on windows 11 24h2 and onwards (that means no ntquerysysteminformation for easy kaslr leaks and you should not rely on prefetch based attacks for kaslr leaks). Instead, one of the intentions of this challenge is to show that you don't need kaslr to pwn the kernel. Without further ado, let's talk about the source code.
 
 ```c
