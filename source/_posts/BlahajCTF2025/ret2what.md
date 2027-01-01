@@ -6,6 +6,7 @@ tags:
 - author-fs
 categories: BlahajCTF 2025
 ---
+by {% person fs %}
 
 Again, this was a writeup I was meant to make in 2025 and I completely forgot to so here it is. This is a userland challenge which revolves around ret2dlresolve but not that straightforward. Anyway, let's look at the challenge src code.
 
