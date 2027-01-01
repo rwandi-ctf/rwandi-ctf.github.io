@@ -1,5 +1,5 @@
 ---
-title: ret2...what
+title: fastnotes
 date: 2027-1-1
 tags: 
 - pwn
