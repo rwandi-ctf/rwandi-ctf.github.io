@@ -146,7 +146,8 @@ int main()
     read(fd, buf, 0x100);
     memcpy(ptr, buf, 0x30);
     sleep(10);
-}```
+}
+```
 
 We see in the taunt() function, it creates a process by running ./test which as we can see from test.c,  mmaps a region that explicitly writes 0x41 into the region and enters an infinite waiting loop since it checks if the first byte of the region is 0x41 which it is. If the loop is broken, it will open the flag file and read it into the memory region. It then initializes seccomp which blocks a whole lot of syscalls (basically anything useful to getting the flag or shell) and finally presents a pretty obvious buffer overflow that is not so easily exploitable as no pop rdi gadgets or that kind of stuff is included. 
 
