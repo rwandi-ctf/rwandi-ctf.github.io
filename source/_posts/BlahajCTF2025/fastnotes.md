@@ -7,6 +7,9 @@ tags:
 categories: BlahajCTF 2025
 ---
 
+by {% person fs %}
+
+
 This is a challenge I wrote for BlahajCTF 2025 quals which is a challenge that revolved arouund fastbin manipulation + largebin attack+ some FSROP (FSOP+ROP). While I will drop the intended exploit code for now, I will give a much more detailed explanation in the future. In the meantime, you should check out (https://ndgsghdj.github.io/writeups/blahaj25.html) who wrote an amazing writeup for this challenge.
 
 ```c
